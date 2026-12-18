@@ -1,0 +1,4 @@
+line 4: kg must be a whole number
+line 5: kg must be from 1 to 500
+line 7: kg must be from 1 to 500
+line 8: expected 2 values
